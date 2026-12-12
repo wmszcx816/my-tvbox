@@ -2301,6 +2301,710 @@ https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="八大戏剧" tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720155115252575_13.png" group-title="港🎋澳",八大戏剧台
 http://61.221.215.25:8800/hls/39/index.m3u8
+#EXTINF:-1 tvg-id="翡翠台" tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="港🎋澳",翡翠台
+http://194.147.100.152/jsy/p3.php/?id=nbefhOnhuQRGrXbwCCCmrg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="明珠台" tvg-logo="https://epg.112114.xyz/logo/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="港🎋澳",明珠台
+http://194.147.100.152/jsy/p3.php/?id=WMAtc7qeliPTiJHJj5O0BA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="VIU TV" tvg-logo="https://epg.112114.xyz/logo/VIUTV.png" group-title="港🎋澳",VIU TV
+http://194.147.100.152/jsy/p3.php/?id=4gRe5Rw0BZ-u6iUsm43yPg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="RHK 31" tvg-logo="https://epg.112114.xyz/logo/RHK31.png" group-title="港🎋澳",RHK 31
+http://194.147.100.152/jsy/p3.php/?id=3nYjaNNb90YhMJWdsZll-Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="RHK 32" tvg-logo="https://epg.112114.xyz/logo/RHK32.png" group-title="港🎋澳",RHK 32
+http://194.147.100.152/jsy/p3.php/?id=Zvfd_6WMTG3c3XPn11EvLA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ViuTV six" tvg-logo="https://epg.112114.xyz/logo/ViuTVsix.png" group-title="港🎋澳",ViuTV six
+http://194.147.100.152/jsy/p3.php/?id=ZUW5DwmZ1A61_SV2cmr4sQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB PLUS" tvg-logo="https://epg.112114.xyz/logo/TVBPLUS.png" group-title="港🎋澳",TVB PLUS
+http://194.147.100.152/jsy/p3.php/?id=fSxK5aoi3AgFsThl_Aatbw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HOY TV76" tvg-logo="https://epg.112114.xyz/logo/HOYTV76.png" group-title="港🎋澳",HOY TV76
+http://194.147.100.152/jsy/p3.php/?id=hhyATFsWJGcyF0EBhMojfg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HOY TV77" tvg-logo="https://epg.112114.xyz/logo/HOYTV77.png" group-title="港🎋澳",HOY TV77
+http://194.147.100.152/jsy/p3.php/?id=VHbJyM8uFtAFSO8HgTFQhQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HOY TV78" tvg-logo="https://epg.112114.xyz/logo/HOYTV78.png" group-title="港🎋澳",HOY TV78
+http://194.147.100.152/jsy/p3.php/?id=-JRXuuSqFmCfi-SR7SOpVQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="澳門蓮花HD" tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E9%96%80%E8%93%AE%E8%8A%B1HD.png" group-title="港🎋澳",澳門蓮花HD
+http://194.147.100.152/jsy/p3.php/?id=ybZkyQbg8AXBZw5kJmQZEg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="澳視澳門HD" tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E8%A6%96%E6%BE%B3%E9%96%80HD.png" group-title="港🎋澳",澳視澳門HD
+http://194.147.100.152/jsy/p3.php/?id=vbt9IAKvcefcl834poxpNQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="澳視葡文HD" tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E8%A6%96%E8%91%A1%E6%96%87HD.png" group-title="港🎋澳",澳視葡文HD
+http://194.147.100.152/jsy/p3.php/?id=d7OTYskT5wSDra-Cws9dJg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="澳門體育HD" tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E9%96%80%E9%AB%94%E8%82%B2HD.png" group-title="港🎋澳",澳門體育HD
+http://194.147.100.152/jsy/p3.php/?id=5ZF4OhZuF27qJnMZBgGa4w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="澳門資訊HD" tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E9%96%80%E8%B3%87%E8%A8%8AHD.png" group-title="港🎋澳",澳門資訊HD
+http://194.147.100.152/jsy/p3.php/?id=RL4EZdvzydMHjSjRoutTlA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="澳門綜藝HD" tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E9%96%80%E7%B6%9C%E8%97%9DHD.png" group-title="港🎋澳",澳門綜藝HD
+http://194.147.100.152/jsy/p3.php/?id=pEIJN2HVzXTrkZlU4y5Zgg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="澳門-Macau" tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E9%96%80-Macau.png" group-title="港🎋澳",澳門-Macau
+http://194.147.100.152/jsy/p3.php/?id=ARZ75B4Pl_qDVUUD9zMqgw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="翡翠台(澳洲時區)" tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="港🎋澳",翡翠台(澳洲時區)
+http://194.147.100.152/jsy/p3.php/?id=RXFpWKJ5HUl1_1UEj1e6hg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="翡翠台(英國時區)" tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="港🎋澳",翡翠台(英國時區)
+http://194.147.100.152/jsy/p3.php/?id=zalZ04JKan1Q19GU0V3wiA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 生活台" tvg-logo="https://epg.112114.xyz/logo/TVB%E7%94%9F%E6%B4%BB%E5%8F%B0.png" group-title="港🎋澳",TVB 生活台
+http://194.147.100.152/jsy/p3.php/?id=YFVCEKHeE3ASTRjDKBXtiA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 功夫台" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%8A%9F%E5%A4%AB%E5%8F%B0.png" group-title="港🎋澳",TVB 功夫台
+http://194.147.100.152/jsy/p3.php/?id=ZaAo-fbPOMfc3sZXbtzNYg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 星河台" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%98%9F%E6%B2%B3%E5%8F%B0.png" group-title="港🎋澳",TVB 星河台
+http://194.147.100.152/jsy/p3.php/?id=SBQbqBBFbjz7jL1bdKYq5A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 18 台" tvg-logo="https://epg.112114.xyz/logo/TVB18%E5%8F%B0.png" group-title="港🎋澳",TVB 18 台
+http://194.147.100.152/jsy/p3.php/?id=OvU_jEuQTJVlGVrGcAYMWg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="有線 18 台" tvg-logo="https://epg.112114.xyz/logo/%E6%9C%89%E7%B7%9A18%E5%8F%B0.png" group-title="港🎋澳",有線 18 台
+http://194.147.100.152/jsy/p3.php/?id=mMnkVay0zKQU_HubaFqi8A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 88 台" tvg-logo="https://epg.112114.xyz/logo/TVB88%E5%8F%B0.png" group-title="港🎋澳",TVB 88 台
+http://194.147.100.152/jsy/p3.php/?id=JuIo_MeFhhv91raIg6nwOA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Popc" tvg-logo="https://epg.112114.xyz/logo/Popc.png" group-title="港🎋澳",Popc
+http://194.147.100.152/jsy/p3.php/?id=rm_YrJPIvpamWexjDWP3NA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="無線新聞台" tvg-logo="https://epg.112114.xyz/logo/%E7%84%A1%E7%B7%9A%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="港🎋澳",無線新聞台
+http://194.147.100.152/jsy/p3.php/?id=Ym25N977qdnp0mkxM_iOjA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW 新聞台" tvg-logo="https://epg.112114.xyz/logo/NOW%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="港🎋澳",NOW 新聞台
+http://194.147.100.152/jsy/p3.php/?id=5Ngq_zxDNJZssbKhmZJgpg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW 直播台" tvg-logo="https://epg.112114.xyz/logo/NOW%E7%9B%B4%E6%92%AD%E5%8F%B0.png" group-title="港🎋澳",NOW 直播台
+http://194.147.100.152/jsy/p3.php/?id=uVThNWppdWTiZvCWrqwLzA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW 財經台" tvg-logo="https://epg.112114.xyz/logo/NOW%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="港🎋澳",NOW 財經台
+http://194.147.100.152/jsy/p3.php/?id=AeZdfLHX42d9PBUG94As3g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Now 爆谷台" tvg-logo="https://epg.112114.xyz/logo/Now%E7%88%86%E8%B0%B7%E5%8F%B0.png" group-title="港🎋澳",Now 爆谷台
+http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Now 星影台" tvg-logo="https://epg.112114.xyz/logo/Now%E6%98%9F%E5%BD%B1%E5%8F%B0.png" group-title="港🎋澳",Now 星影台
+http://194.147.100.152/jsy/p3.php/?id=ZZ1VonUCqKMBGRIlJMO1Ug&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Now 華劇台" tvg-logo="https://epg.112114.xyz/logo/Now%E5%8D%8E%E5%89%A7%E5%8F%B0.png" group-title="港🎋澳",Now 華劇台
+http://194.147.100.152/jsy/p3.php/?id=nBEgI6mnUsrsKr3z5a3wjg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="MOVIE MOVIE" tvg-logo="https://epg.112114.xyz/logo/MOVIE%20MOVIE.png" group-title="港🎋澳",MOVIE MOVIE
+http://194.147.100.152/jsy/p3.php/?id=AyqxkOA3y0rauHQuZxiZBw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Now Golf 2" tvg-logo="https://epg.112114.xyz/logo/Now%20Golf%202.png" group-title="港🎋澳",Now Golf 2
+http://194.147.100.152/jsy/p3.php/?id=4o7hoK1Qssq9jDE3-Bu6FQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Now Golf 3" tvg-logo="https://epg.112114.xyz/logo/Now%20Golf%203.png" group-title="港🎋澳",Now Golf 3
+http://194.147.100.152/jsy/p3.php/?id=jlX3uAcl-77iEnlpeCo2Ng&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW  Prime" tvg-logo="https://epg.112114.xyz/logo/NOWPrime.png" group-title="港🎋澳",NOW  Prime
+http://194.147.100.152/jsy/p3.php/?id=nCvLaF7CmQ9ayA4zbWsc_A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW 英超 621" tvg-logo="https://epg.112114.xyz/logo/NOW%E8%8B%B1%E8%B6%85621.png" group-title="港🎋澳",NOW 英超 621
+http://194.147.100.152/jsy/p3.php/?id=gwWh2oMAxdN0sKGyyrUiRg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW sports 1" tvg-logo="https://epg.112114.xyz/logo/NOWsports1.png" group-title="港🎋澳",NOW sports 1
+http://194.147.100.152/jsy/p3.php/?id=r1K-v4bAetFuu7jOZERmhQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW sports 2" tvg-logo="https://epg.112114.xyz/logo/NOWsports2.png" group-title="港🎋澳",NOW sports 2
+http://194.147.100.152/jsy/p3.php/?id=ZoQxBfJoe-MgbkGX2X9-uA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW sports 3" tvg-logo="https://epg.112114.xyz/logo/NOWsports3.png" group-title="港🎋澳",NOW sports 3
+http://194.147.100.152/jsy/p3.php/?id=5H7qN_IweKCNJOAz3n4tcA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW sports 4" tvg-logo="https://epg.112114.xyz/logo/NOWsports4.png" group-title="港🎋澳",NOW sports 4
+http://194.147.100.152/jsy/p3.php/?id=HsrrXY-7oI38BdVNHWRBlg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW sports 5" tvg-logo="https://epg.112114.xyz/logo/NOWsports5.png" group-title="港🎋澳",NOW sports 5
+http://194.147.100.152/jsy/p3.php/?id=kU1rBh7aru4VvXl3c72pZg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW sports 6" tvg-logo="https://epg.112114.xyz/logo/NOWsports6.png" group-title="港🎋澳",NOW sports 6
+http://194.147.100.152/jsy/p3.php/?id=Fxv2RUD4SKatYaCzxiI9Hg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NOW sports 7" tvg-logo="https://epg.112114.xyz/logo/NOWsports7.png" group-title="港🎋澳",NOW sports 7
+http://194.147.100.152/jsy/p3.php/?id=JL_Iwf-vqtw6mLDet4b_hg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Now Sports Plus" tvg-logo="https://epg.112114.xyz/logo/Now%20Sports%20Plus.png" group-title="港🎋澳",Now Sports Plus
+http://194.147.100.152/jsy/p3.php/?id=tK8Wpc0419FGS0dIN74Afg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="千禧經典台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%83%E7%A6%A7%E7%B6%93%E5%85%B8%E5%8F%B0.png" group-title="港🎋澳",千禧經典台
+http://194.147.100.152/jsy/p3.php/?id=hk9efy6iqUiwijzdxwuLAg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 兒童台" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%85%92%E7%AB%A5%E5%8F%B0.png" group-title="港🎋澳",TVB 兒童台
+http://194.147.100.152/jsy/p3.php/?id=GaokJfMKloVcEcj0kigj4w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="黃金華語劇" tvg-logo="https://epg.112114.xyz/logo/%E9%BB%83%E9%87%91%E8%8F%AF%E8%AA%9E%E5%8A%87.png" group-title="港🎋澳",黃金華語劇
+http://194.147.100.152/jsy/p3.php/?id=8oGo1OYC0aW3dulXJGoygw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 華語劇" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%8D%8E%E8%AF%AD%E5%89%A7.png" group-title="港🎋澳",TVB 華語劇
+http://194.147.100.152/jsy/p3.php/?id=xLxI-Nclx55zUBoCqb33YA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 戲曲台" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%88%B2%E6%9B%B2%E5%8F%B0.png" group-title="港🎋澳",TVB 戲曲台
+http://194.147.100.152/jsy/p3.php/?id=1opYvgG35pxdcQVZpT89-A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 亞洲劇" tvg-logo="https://epg.112114.xyz/logo/TVB%E4%BA%9A%E6%B4%B2%E5%89%A7.png" group-title="港🎋澳",TVB 亞洲劇
+http://194.147.100.152/jsy/p3.php/?id=BblCOoKrwtfmNs4KrvxdXg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 粵語台" tvg-logo="https://epg.112114.xyz/logo/TVB%E7%B2%B5%E8%AA%9E%E5%8F%B0.png" group-title="港🎋澳",TVB 粵語台
+http://194.147.100.152/jsy/p3.php/?id=7vQfhvVnO_cSrkB1YV460A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB    EYT" tvg-logo="https://epg.112114.xyz/logo/TVBEYT.png" group-title="港🎋澳",TVB    EYT
+http://194.147.100.152/jsy/p3.php/?id=DME8F8oVuo85kVVj9XYTDw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 獎門人" tvg-logo="https://epg.112114.xyz/logo/TVB%E7%8D%8E%E9%96%80%E4%BA%BA.png" group-title="港🎋澳",TVB 獎門人
+http://194.147.100.152/jsy/p3.php/?id=rjm9kGHi9QSYmUwiIz0U3w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 識食台" tvg-logo="https://epg.112114.xyz/logo/TVB%E8%AD%98%E9%A3%9F%E5%8F%B0.png" group-title="港🎋澳",TVB 識食台
+http://194.147.100.152/jsy/p3.php/?id=4u7cnP9NqHnXxSEt65yqSA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 識嘆台" tvg-logo="https://epg.112114.xyz/logo/TVB%E8%AD%98%E5%98%86%E5%8F%B0.png" group-title="港🎋澳",TVB 識嘆台
+http://194.147.100.152/jsy/p3.php/?id=YCsErkyulmgx0ML3G994uA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 音樂台" tvg-logo="https://epg.112114.xyz/logo/TVB%E9%9F%B3%E6%A8%82%E5%8F%B0.png" group-title="港🎋澳",TVB 音樂台
+http://194.147.100.152/jsy/p3.php/?id=8kXTeR2_FKt7xHuesBdh5Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 金曲台" tvg-logo="https://epg.112114.xyz/logo/TVB%E9%87%91%E6%9B%B2%E5%8F%B0.png" group-title="港🎋澳",TVB 金曲台
+http://194.147.100.152/jsy/p3.php/?id=A5nqgqU-V7gqHoq9js-AMg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 煲劇台" tvg-logo="https://epg.112114.xyz/logo/TVB%E7%85%B2%E5%8A%87%E5%8F%B0.png" group-title="港🎋澳",TVB 煲劇台
+http://194.147.100.152/jsy/p3.php/?id=da129-0JoYRisbp00UcD2g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 劇場台" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%8A%87%E5%A0%B4%E5%8F%B0.png" group-title="港🎋澳",TVB 劇場台
+http://194.147.100.152/jsy/p3.php/?id=0VgmQR4TnL-j_f73xULntQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 話當年" tvg-logo="https://epg.112114.xyz/logo/TVB%E8%A9%B1%E7%95%B6%E5%B9%B4.png" group-title="港🎋澳",TVB 話當年
+http://194.147.100.152/jsy/p3.php/?id=TXZtZC_tooU-Z17_XQhgwg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB 體育台" tvg-logo="https://epg.112114.xyz/logo/TVB%E9%AB%94%E8%82%B2%E5%8F%B0.png" group-title="港🎋澳",TVB 體育台
+http://194.147.100.152/jsy/p3.php/?id=RWBcA_aMk_21IVR4m7ntjw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="黃金翡翠台" tvg-logo="https://epg.112114.xyz/logo/%E9%BB%83%E9%87%91%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="港🎋澳",黃金翡翠台
+http://194.147.100.152/jsy/p3.php/?id=o30xiAHXLsD80kQFjnrd-Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="鳳凰中文台" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87%E5%8F%B0.png" group-title="港🎋澳",鳳凰中文台
+http://194.147.100.152/jsy/p3.php/?id=jEfraw0tDzM6W-HmkBff9g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="鳳凰香港台" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF%E5%8F%B0.png" group-title="港🎋澳",鳳凰香港台
+http://194.147.100.152/jsy/p3.php/?id=Oa2v4v96NvWFuGIY7B_hQg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="鳳凰資訊台" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="港🎋澳",鳳凰資訊台
+http://194.147.100.152/jsy/p3.php/?id=4l_2Jq6joQAtGPXI-g-CYw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVB娛樂新聞" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E.png" group-title="港🎋澳",TVB娛樂新聞
+http://194.147.100.152/jsy/p3.php/?id=wSrC-7Txw2gZl7brq8Md3g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="美亞電影台" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="港🎋澳",美亞電影台
+http://194.147.100.152/jsy/p3.php/?id=8OTuEV2N6-Ktlv7Jlelt4w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="天映經典頻道" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8%E9%A2%91%E9%81%93.png" group-title="港🎋澳",天映經典頻道
+http://194.147.100.152/jsy/p3.php/?id=rQgCKFK6lP0kCza5NgxcLw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="台視" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A6%96.png" group-title="台🎋湾",台視
+http://194.147.100.152/jsy/p3.php/?id=wjR2e2nzoMLQh8n5MHP35w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中視" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A6%96.png" group-title="台🎋湾",中視
+http://194.147.100.152/jsy/p3.php/?id=_gjHsmfljtN3MG92Gu-_7A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="民視" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A6%96.png" group-title="台🎋湾",民視
+http://194.147.100.152/jsy/p3.php/?id=yE8cP3Lx3prsCOnzoXzGvw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="華視" tvg-logo="https://epg.112114.xyz/logo/%E8%8F%AF%E8%A6%96.png" group-title="台🎋湾",華視
+http://194.147.100.152/jsy/p3.php/?id=-NQsMLkK2yQXq9XxaGne8A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="公視" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AC%E8%A6%96.png" group-title="台🎋湾",公視
+http://194.147.100.152/jsy/p3.php/?id=t6mciTJoqYU7irwCCjlaIA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="公視2" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AC%E8%A6%962.png" group-title="台🎋湾",公視2
+http://194.147.100.152/jsy/p3.php/?id=4V-gSoNoaN5M5xZuv8zUfQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="公視戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AC%E8%A6%96%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",公視戲劇台
+http://194.147.100.152/jsy/p3.php/?id=aHTi2VhhXVao8MsUYBCrOA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="民視第壹台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A6%96%E7%AC%AC%E5%A3%B9%E5%8F%B0.png" group-title="台🎋湾",民視第壹台
+http://194.147.100.152/jsy/p3.php/?id=__zm0pwLUytdErsnDDHrbA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="民視台灣台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A6%96%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="台🎋湾",民視台灣台
+http://194.147.100.152/jsy/p3.php/?id=Vwl_47B87U2cJtXJDbqBMw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="民視影劇台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A6%96%E5%BD%B1%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",民視影劇台
+http://194.147.100.152/jsy/p3.php/?id=kKnALFTGBC2SBEp4z75qBA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="民視綜藝台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A6%96%E7%B6%9C%E8%97%9D%E5%8F%B0.png" group-title="台🎋湾",民視綜藝台
+http://194.147.100.152/jsy/p3.php/?id=QfbUDYDIElLRe47Eirjmzw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍華戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E8%8F%AF%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",龍華戲劇台
+http://194.147.100.152/jsy/p3.php/?id=qNfIvi3BAXDL0M6brcWEYw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍華影劇台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E8%8F%AF%E5%BD%B1%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",龍華影劇台
+http://194.147.100.152/jsy/p3.php/?id=3cDIOMkzo1kimrLx16UYrw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍華偶像台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E8%8F%AF%E5%81%B6%E5%83%8F%E5%8F%B0.png" group-title="台🎋湾",龍華偶像台
+http://194.147.100.152/jsy/p3.php/?id=Og0IgsgDwDJMA3bM2b_mUA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍華日韓台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E8%8F%AF%E6%97%A5%E9%9F%93%E5%8F%B0.png" group-title="台🎋湾",龍華日韓台
+http://194.147.100.152/jsy/p3.php/?id=YjPT4GLMvCREacNHET01Pg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍華經典台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E8%8F%AF%E7%B6%93%E5%85%B8%E5%8F%B0.png" group-title="台🎋湾",龍華經典台
+http://194.147.100.152/jsy/p3.php/?id=dtYKjmH8FZ6_zzgc1tqE7w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍華卡通台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E8%8F%AF%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="台🎋湾",龍華卡通台
+http://194.147.100.152/jsy/p3.php/?id=bLlyUbqOcsJ4HSXP66PeEA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="MOMO親子台" tvg-logo="https://epg.112114.xyz/logo/MOMO%E8%A6%AA%E5%AD%90%E5%8F%B0.png" group-title="台🎋湾",MOMO親子台
+http://194.147.100.152/jsy/p3.php/?id=rQuh8_vvug0Z0OfbwZw6yA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="MOMO綜合台" tvg-logo="https://epg.112114.xyz/logo/MOMO%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",MOMO綜合台
+http://194.147.100.152/jsy/p3.php/?id=MGY5SHEXszdj_3GUYVmgEw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="緯來綜合台" tvg-logo="https://epg.112114.xyz/logo/%E7%B7%AF%E4%BE%86%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",緯來綜合台
+http://194.147.100.152/jsy/p3.php/?id=sW2OUQ9lyk554T3YgV191A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="緯來戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E7%B7%AF%E4%BE%86%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",緯來戲劇台
+http://194.147.100.152/jsy/p3.php/?id=e9DYTvF4I7F6Krw2fKHR7A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="緯來育樂台" tvg-logo="https://epg.112114.xyz/logo/%E7%B7%AF%E4%BE%86%E8%82%B2%E6%A8%82%E5%8F%B0.png" group-title="台🎋湾",緯來育樂台
+http://194.147.100.152/jsy/p3.php/?id=xH4PPK-syj2kYIXVagjMjg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="緯來日本台" tvg-logo="https://epg.112114.xyz/logo/%E7%B7%AF%E4%BE%86%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="台🎋湾",緯來日本台
+http://194.147.100.152/jsy/p3.php/?id=qlLOdmqhNG3bU_6JhcKCcw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="緯來體育台" tvg-logo="https://epg.112114.xyz/logo/%E7%B7%AF%E4%BE%86%E9%AB%94%E8%82%B2%E5%8F%B0.png" group-title="台🎋湾",緯來體育台
+http://194.147.100.152/jsy/p3.php/?id=cHiL6R8qdHaLiCi1hIX7Ng&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="緯來精采台" tvg-logo="https://epg.112114.xyz/logo/%E7%B7%AF%E4%BE%86%E7%B2%BE%E9%87%87%E5%8F%B0.png" group-title="台🎋湾",緯來精采台
+http://194.147.100.152/jsy/p3.php/?id=4gAbn2NGJMhr0VDM9dboXw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="三立台灣台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="台🎋湾",三立台灣台
+http://194.147.100.152/jsy/p3.php/?id=E3ODXWfFcZnt0wQOcGql0w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="三立戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",三立戲劇台
+http://194.147.100.152/jsy/p3.php/?id=6EzfZFLlssBACS0BzDVk7Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="三立綜合台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",三立綜合台
+http://194.147.100.152/jsy/p3.php/?id=gB7duxVQbaT1svjR2BHFeg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="三立都會台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E9%83%BD%E6%9C%83%E5%8F%B0.png" group-title="台🎋湾",三立都會台
+http://194.147.100.152/jsy/p3.php/?id=Tb28DlsJkLQdbDi79WrHlA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVBS" tvg-logo="https://epg.112114.xyz/logo/TVBS.png" group-title="台🎋湾",TVBS
+http://194.147.100.152/jsy/p3.php/?id=rSaiDDUN9JqvDXxvpee3rg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVBS-N HD" tvg-logo="https://epg.112114.xyz/logo/TVBS-NHD.png" group-title="台🎋湾",TVBS-N HD
+http://194.147.100.152/jsy/p3.php/?id=d16hDmnuvmT9nIeea_nOtQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVBS asia" tvg-logo="https://epg.112114.xyz/logo/TVBSasia.png" group-title="台🎋湾",TVBS asia
+http://194.147.100.152/jsy/p3.php/?id=phNtajLIDZp68m5sHqNpbA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVBS精采台" tvg-logo="https://epg.112114.xyz/logo/TVBS%E7%B2%BE%E9%87%87%E5%8F%B0.png" group-title="台🎋湾",TVBS精采台
+http://194.147.100.152/jsy/p3.php/?id=gEuK_C-54Lsc-hk8a4bXZA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TVBS-G  HD" tvg-logo="https://epg.112114.xyz/logo/TVBS-GHD.png" group-title="台🎋湾",TVBS-G  HD
+http://194.147.100.152/jsy/p3.php/?id=3VDxasUNY62PeQvV-5nElw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA影居台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E5%BD%B1%E5%B1%85%E5%8F%B0.png" group-title="台🎋湾",ELTA影居台
+http://194.147.100.152/jsy/p3.php/?id=lyL9LZPFDKicA6ZPmEGSzA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA綜合台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",ELTA綜合台
+http://194.147.100.152/jsy/p3.php/?id=_MQXiCQrteo2Y9J4bbrgug&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA日韓台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E6%97%A5%E9%9F%93%E5%8F%B0.png" group-title="台🎋湾",ELTA日韓台
+http://194.147.100.152/jsy/p3.php/?id=mtIaffSthnXU-UD2Zn1rkg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="EYE 旅遊台" tvg-logo="https://epg.112114.xyz/logo/EYE%E6%97%85%E9%81%8A%E5%8F%B0.png" group-title="台🎋湾",EYE 旅遊台
+http://194.147.100.152/jsy/p3.php/?id=k6gBEbKxLxvaBDc2lEY3wA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="EYE 戲劇台" tvg-logo="https://epg.112114.xyz/logo/EYE%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",EYE 戲劇台
+http://194.147.100.152/jsy/p3.php/?id=R8nvGl38QEeITi5E9ssiuA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="八大第壹台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E5%A3%B9%E5%8F%B0.png" group-title="台🎋湾",八大第壹台
+http://194.147.100.152/jsy/p3.php/?id=OxnQkAxvuCGp3yeDOu5BBA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="八大綜合台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",八大綜合台
+http://194.147.100.152/jsy/p3.php/?id=y3RW3v-YLIbqJVh3eCPNWg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="八大戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",八大戲劇台
+http://194.147.100.152/jsy/p3.php/?id=PEkP3FE0Cs8o6j2jfcwJzg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="八大娛樂台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E5%A8%9B%E6%A8%82%E5%8F%B0.png" group-title="台🎋湾",八大娛樂台
+http://194.147.100.152/jsy/p3.php/?id=Rf-AWaFSf-tLJMkcre0gXw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="八大精彩台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%B2%BE%E5%BD%A9%E5%8F%B0.png" group-title="台🎋湾",八大精彩台
+http://194.147.100.152/jsy/p3.php/?id=hhhfqGL6wrP6GJc66BT37w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="八大綜藝台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%B6%9C%E8%97%9D%E5%8F%B0.png" group-title="台🎋湾",八大綜藝台
+http://194.147.100.152/jsy/p3.php/?id=xHMv-0QIHBBwHkR7yg6LZw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="采昌影劇台" tvg-logo="https://epg.112114.xyz/logo/%E9%87%87%E6%98%8C%E5%BD%B1%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",采昌影劇台
+http://194.147.100.152/jsy/p3.php/?id=aAQoyzcVjSTVv29KTsHU5Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="華藝綜合台" tvg-logo="https://epg.112114.xyz/logo/%E8%8F%AF%E8%97%9D%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",華藝綜合台
+http://194.147.100.152/jsy/p3.php/?id=1bS93KVNka4v7M9oLd7dsw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天日本台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="台🎋湾",靖天日本台
+http://194.147.100.152/jsy/p3.php/?id=tvR43l5ljkfH7qz6pRk2Lg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",靖天戲劇台
+http://194.147.100.152/jsy/p3.php/?id=LJ42qBgyjAOYloTNEEAuxw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天國際台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E5%9C%8B%E9%9A%9B%E5%8F%B0.png" group-title="台🎋湾",靖天國際台
+http://194.147.100.152/jsy/p3.php/?id=1XGHTa1PLyl-Q5Jn-bJCrg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天歡樂台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E6%AD%A1%E6%A8%82%E5%8F%B0.png" group-title="台🎋湾",靖天歡樂台
+http://194.147.100.152/jsy/p3.php/?id=3mTfqg4TllZ6N2m8Gk2cqA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天綜合台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",靖天綜合台
+http://194.147.100.152/jsy/p3.php/?id=L9-IblSZG-R3sjsb68EPog&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天資訊台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E8%B3%87%E8%A8%8A%E5%8F%B0.png" group-title="台🎋湾",靖天資訊台
+http://194.147.100.152/jsy/p3.php/?id=3Inw-gcN1Oxx_uc_wRigIQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天育樂台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E8%82%B2%E6%A8%82%E5%8F%B0.png" group-title="台🎋湾",靖天育樂台
+http://194.147.100.152/jsy/p3.php/?id=9Prtf7wloHm8XUSJ_Fb8FA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天卡通台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="台🎋湾",靖天卡通台
+http://194.147.100.152/jsy/p3.php/?id=KlYxPPhEExar2b-purp2gg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖洋戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E6%B4%8B%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",靖洋戲劇台
+http://194.147.100.152/jsy/p3.php/?id=1SFR4u3hP6caCncBID9KlA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖洋卡通台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E6%B4%8B%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="台🎋湾",靖洋卡通台
+http://194.147.100.152/jsy/p3.php/?id=VwRAxHdq062QryjhfKhs1g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中視菁采台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A6%96%E8%8F%81%E9%87%87%E5%8F%B0.png" group-title="台🎋湾",中視菁采台
+http://194.147.100.152/jsy/p3.php/?id=WKeohP8KT1lleUZdhdZT7Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中視經典台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A6%96%E7%B6%93%E5%85%B8%E5%8F%B0.png" group-title="台🎋湾",中視經典台
+http://194.147.100.152/jsy/p3.php/?id=AADXxBMnSWsRQA0RSfInfQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="台灣戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E7%81%A3%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",台灣戲劇台
+http://194.147.100.152/jsy/p3.php/?id=9meiyq9bmCW8AXaWn2-FKg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中天綜合台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",中天綜合台
+http://194.147.100.152/jsy/p3.php/?id=6-XF526IpeH2zJKtNpLiuA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中天娛樂台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E5%A8%9B%E6%A8%82%E5%8F%B0.png" group-title="台🎋湾",中天娛樂台
+http://194.147.100.152/jsy/p3.php/?id=Ea8Jx_71a6JTm2Dhrd_DsQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東森戲劇台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="台🎋湾",東森戲劇台
+http://194.147.100.152/jsy/p3.php/?id=ZRhj1j5kDRoW_p49jLCMTw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東森綜合台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",東森綜合台
+http://194.147.100.152/jsy/p3.php/?id=7Wai_ghPx8s-ZBxA_oLwUg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東森超視台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E8%B6%85%E8%A6%96%E5%8F%B0.png" group-title="台🎋湾",東森超視台
+http://194.147.100.152/jsy/p3.php/?id=oaNpRlPfXX8WR9xtV7FvIg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東森幼幼台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E5%B9%BC%E5%B9%BC%E5%8F%B0.png" group-title="台🎋湾",東森幼幼台
+http://194.147.100.152/jsy/p3.php/?id=5TjRsnqQsX4kNj3mL2xxOw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="美食星球台" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83%E5%8F%B0.png" group-title="台🎋湾",美食星球台
+http://194.147.100.152/jsy/p3.php/?id=e2kl8unwSBOCZiPBzBf4lw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="亞洲旅遊台" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%9E%E6%B4%B2%E6%97%85%E9%81%8A%E5%8F%B0.png" group-title="台🎋湾",亞洲旅遊台
+http://194.147.100.152/jsy/p3.php/?id=gojWv9dxrxfSFqdAY1iTyw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="亞洲美食台" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%9A%E6%B4%B2%E7%BE%8E%E9%A3%9F%E5%8F%B0.png" group-title="台🎋湾",亞洲美食台
+http://194.147.100.152/jsy/p3.php/?id=6yrWcUJftVRtgTAPHUC3QA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="高點綜合台" tvg-logo="https://epg.112114.xyz/logo/%E9%AB%98%E9%BB%9E%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",高點綜合台
+http://194.147.100.152/jsy/p3.php/?id=-oLr6Ka1BOkohPzHJdpeRw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="台視綜合台" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A6%96%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",台視綜合台
+http://194.147.100.152/jsy/p3.php/?id=FQSVbhq1bvdl7RC3DubrqQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="韓國娛樂台" tvg-logo="https://epg.112114.xyz/logo/%E9%9F%93%E5%9C%8B%E5%A8%9B%E6%A8%82%E5%8F%B0.png" group-title="台🎋湾",韓國娛樂台
+http://194.147.100.152/jsy/p3.php/?id=eNeUYgVhNOvKXbtlHvV10Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="JET 綜合台" tvg-logo="https://epg.112114.xyz/logo/JET%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",JET 綜合台
+http://194.147.100.152/jsy/p3.php/?id=g-FhfgghcCEFY0Rm7cj83A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="國興衛視台" tvg-logo="https://epg.112114.xyz/logo/%E5%9C%8B%E8%88%88%E8%A1%9B%E8%A6%96%E5%8F%B0.png" group-title="台🎋湾",國興衛視台
+http://194.147.100.152/jsy/p3.php/?id=F72FovCtAc_rWJRJV2p51A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="非凡商業台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%9E%E5%87%A1%E5%95%86%E6%A5%AD%E5%8F%B0.png" group-title="台🎋湾",非凡商業台
+http://194.147.100.152/jsy/p3.php/?id=4sEPa7OzA1FHaYCvU4xweg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="第一商業台" tvg-logo="https://epg.112114.xyz/logo/%E7%AC%AC%E4%B8%80%E5%95%86%E6%A5%AD%E5%8F%B0.png" group-title="台🎋湾",第一商業台
+http://194.147.100.152/jsy/p3.php/?id=r-WyrAyPvfkCX8g2-cDSqQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="年代MUCH台" tvg-logo="https://epg.112114.xyz/logo/%E5%B9%B4%E4%BB%A3MUCH%E5%8F%B0.png" group-title="台🎋湾",年代MUCH台
+http://194.147.100.152/jsy/p3.php/?id=im9w-GEEszAJfeUj15z-5Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東風衛視台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E9%A2%A8%E8%A1%9B%E8%A6%96%E5%8F%B0.png" group-title="台🎋湾",東風衛視台
+http://194.147.100.152/jsy/p3.php/?id=dQzPL-h8jwp1XB91ve4N5A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="霹靂台灣台" tvg-logo="https://epg.112114.xyz/logo/%E9%9C%B9%E9%9D%82%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="台🎋湾",霹靂台灣台
+http://194.147.100.152/jsy/p3.php/?id=NMKgh_eUq8G7zdU51HmXtQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="客家電視台" tvg-logo="https://epg.112114.xyz/logo/%E5%AE%A2%E5%AE%B6%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="台🎋湾",客家電視台
+http://194.147.100.152/jsy/p3.php/?id=I0u_YJCTDMh79kKNzobVaw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="金光布袋戲" tvg-logo="https://epg.112114.xyz/logo/%E9%87%91%E5%85%89%E5%B8%83%E8%A2%8B%E6%88%B2.png" group-title="台🎋湾",金光布袋戲
+http://194.147.100.152/jsy/p3.php/?id=nSfacrBFUkAqDbxEbfzF3Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="國會頻道1台" tvg-logo="https://epg.112114.xyz/logo/%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%931%E5%8F%B0.png" group-title="台🎋湾",國會頻道1台
+http://194.147.100.152/jsy/p3.php/?id=Erlpf9ZsK52gmdQRQ2rwFg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="國會頻道2台" tvg-logo="https://epg.112114.xyz/logo/%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%932%E5%8F%B0.png" group-title="台🎋湾",國會頻道2台
+http://194.147.100.152/jsy/p3.php/?id=k4D9OYIogrKmpSr1NCDd0Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="原住民電視台" tvg-logo="https://epg.112114.xyz/logo/%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="台🎋湾",原住民電視台
+http://194.147.100.152/jsy/p3.php/?id=FUzTYcuro88GZ28ZdfrAQQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="豬哥亮歌廳秀" tvg-logo="https://epg.112114.xyz/logo/%E8%B1%AC%E5%93%A5%E4%BA%AE%E6%AD%8C%E5%BB%B3%E7%A7%80.png" group-title="台🎋湾",豬哥亮歌廳秀
+http://194.147.100.152/jsy/p3.php/?id=rHZCbMXkeUYzUXJZIvktMg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="空中英語教室" tvg-logo="https://epg.112114.xyz/logo/%E7%A9%BA%E4%B8%AD%E8%8B%B1%E8%AA%9E%E6%95%99%E5%AE%A4.png" group-title="台🎋湾",空中英語教室
+http://194.147.100.152/jsy/p3.php/?id=iIFqHkxoc8OWcIOSpItvpw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="麥卡貝綜藝台" tvg-logo="https://epg.112114.xyz/logo/%E9%BA%A5%E5%8D%A1%E8%B2%9D%E7%B6%9C%E8%97%9D%E5%8F%B0.png" group-title="台🎋湾",麥卡貝綜藝台
+http://194.147.100.152/jsy/p3.php/?id=UVKVvq4OfQwIandn1q8PfA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ETtoday綜合台" tvg-logo="https://epg.112114.xyz/logo/ETtoday%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="台🎋湾",ETtoday綜合台
+http://194.147.100.152/jsy/p3.php/?id=Dow1fBrgWUd-zXDWXy8r6Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTV生活英語台" tvg-logo="https://epg.112114.xyz/logo/ELTV%E7%94%9F%E6%B4%BB%E8%8B%B1%E8%AA%9E%E5%8F%B0.png" group-title="台🎋湾",ELTV生活英語台
+http://194.147.100.152/jsy/p3.php/?id=FT5WYkVWSMbxjU4T_zsNmQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="LiveABC互動英語頻道" tvg-logo="https://epg.112114.xyz/logo/LiveABC%E4%BA%92%E5%8A%A8%E8%8B%B1%E8%AF%AD%E9%A2%91%E9%81%93.png" group-title="台🎋湾",LiveABC互動英語頻道
+http://194.147.100.152/jsy/p3.php/?id=8Ovs28B-HRy3rdirzTIk0w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="CN卡通" tvg-logo="https://epg.112114.xyz/logo/CN%E5%8D%A1%E9%80%9A.png" group-title="台🎋湾",CN卡通
+http://194.147.100.152/jsy/p3.php/?id=YE3FfMhNBXqb6XYTS3JHKA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Animax" tvg-logo="https://epg.112114.xyz/logo/Animax.png" group-title="台🎋湾",Animax
+http://194.147.100.152/jsy/p3.php/?id=bc7r9dx_hn6y7afw2Zp7zg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Nicke Jr" tvg-logo="https://epg.112114.xyz/logo/NickeJr.png" group-title="台🎋湾",Nicke Jr
+http://194.147.100.152/jsy/p3.php/?id=tR-b_0do-3zyniqZw-Js-A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="曼迪日本台" tvg-logo="https://epg.112114.xyz/logo/%E6%9B%BC%E8%BF%AA%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="台🎋湾",曼迪日本台
+http://194.147.100.152/jsy/p3.php/?id=26cCjY0RKQSueu-xWiTnEA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Nickelodeon" tvg-logo="https://epg.112114.xyz/logo/Nickelodeon.png" group-title="台🎋湾",Nickelodeon
+http://194.147.100.152/jsy/p3.php/?id=as8xGeJMilLno1z6e5Q51g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="BBCcbeebies" tvg-logo="https://epg.112114.xyz/logo/BBCcbeebies.png" group-title="台🎋湾",BBCcbeebies
+http://194.147.100.152/jsy/p3.php/?id=Nk0UyZ87_hXvX4y6Y_ZCcQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="CARTOONITO" tvg-logo="https://epg.112114.xyz/logo/CARTOONITO.png" group-title="台🎋湾",CARTOONITO
+http://194.147.100.152/jsy/p3.php/?id=_DWR7OUHK9PO_eIPV_rUmA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Dreamworks" tvg-logo="https://epg.112114.xyz/logo/Dreamworks.png" group-title="台🎋湾",Dreamworks
+http://194.147.100.152/jsy/p3.php/?id=2kBHebAjGFDG1ALpDd1Dzw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="人間衛視" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%BA%E9%96%93%E8%A1%9B%E8%A6%96.png" group-title="台🎋湾",人間衛視
+http://194.147.100.152/jsy/p3.php/?id=lLNJjbybPkJ9Ae37x-H2Sw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="大愛一台" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E6%84%9B%E4%B8%80%E5%8F%B0.png" group-title="台🎋湾",大愛一台
+http://194.147.100.152/jsy/p3.php/?id=6-u5JFLow2xgYoXHykMuCg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="大愛二台" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E6%84%9B%E4%BA%8C%E5%8F%B0.png" group-title="台🎋湾",大愛二台
+http://194.147.100.152/jsy/p3.php/?id=OqqFc7waz_AJPKSvi3OOfQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="華藏衛視" tvg-logo="https://epg.112114.xyz/logo/%E8%8F%AF%E8%97%8F%E8%A1%9B%E8%A6%96.png" group-title="台🎋湾",華藏衛視
+http://194.147.100.152/jsy/p3.php/?id=8d7A5Rveu58Afie5zfD--A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="好消息1台" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%BD%E6%B6%88%E6%81%AF1%E5%8F%B0.png" group-title="台🎋湾",好消息1台
+http://194.147.100.152/jsy/p3.php/?id=H7TPFv8LzoCUlnhr-oZz7Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="好消息2台" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%BD%E6%B6%88%E6%81%AF2%E5%8F%B0.png" group-title="台🎋湾",好消息2台
+http://194.147.100.152/jsy/p3.php/?id=INltO0cRkVJXvIzRT_tSbQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="唯心電視台" tvg-logo="https://epg.112114.xyz/logo/%E5%94%AF%E5%BF%83%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="台🎋湾",唯心電視台
+http://194.147.100.152/jsy/p3.php/?id=BOj_POrBdun3tokXWJMMZA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="無上師電視" tvg-logo="https://epg.112114.xyz/logo/%E7%84%A1%E4%B8%8A%E5%B8%AB%E9%9B%BB%E8%A6%96.png" group-title="台🎋湾",無上師電視
+http://194.147.100.152/jsy/p3.php/?id=qDYP9riIMw3Vt_IXcpZteA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="生命電視台" tvg-logo="https://epg.112114.xyz/logo/%E7%94%9F%E5%91%BD%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="台🎋湾",生命電視台
+http://194.147.100.152/jsy/p3.php/?id=KVrhxV6Q3DTX2V_8kQINPQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="佛衛慈悲台" tvg-logo="https://epg.112114.xyz/logo/%E4%BD%9B%E8%A1%9B%E6%85%88%E6%82%B2%E5%8F%B0.png" group-title="台🎋湾",佛衛慈悲台
+http://194.147.100.152/jsy/p3.php/?id=aXcZjt5PymziIzGE6O0xCA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="古典音樂台" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%A4%E5%85%B8%E9%9F%B3%E4%B9%90%E5%8F%B0.png" group-title="台🎋湾",古典音樂台
+http://194.147.100.152/jsy/p3.php/?id=9pR9Okf8Ut25FmO1W5-a8Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="電影原聲台CMusic" tvg-logo="https://epg.112114.xyz/logo/%E9%9B%BB%E5%BD%B1%E5%8E%9F%E8%81%B2%E5%8F%B0CMusic.png" group-title="台🎋湾",電影原聲台CMusic
+http://194.147.100.152/jsy/p3.php/?id=mJcub4PuJvY9TmfHm7wMjQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Mezzo Live HD" tvg-logo="https://epg.112114.xyz/logo/Mezzo%20Live%20HD.png" group-title="台🎋湾",Mezzo Live HD
+http://194.147.100.152/jsy/p3.php/?id=FWCh7Uve17w0rMwQHuLMlA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FashionBox" tvg-logo="https://epg.112114.xyz/logo/FashionBox.png" group-title="台🎋湾",FashionBox
+http://194.147.100.152/jsy/p3.php/?id=B7eX1h52MD6YDmjkxIXdeQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Z" tvg-logo="https://epg.112114.xyz/logo/Z.png" group-title="台🎋湾",Z
+http://194.147.100.152/jsy/p3.php/?id=dIK2LiqQGJIDSE9AzMi1MQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="時尚運動X" tvg-logo="https://epg.112114.xyz/logo/%E6%99%82%E5%B0%9A%E9%81%8B%E5%8B%95X.png" group-title="台🎋湾",時尚運動X
+http://194.147.100.152/jsy/p3.php/?id=THr649en6DgwWJcOWJYXTg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="智林體育台" tvg-logo="https://epg.112114.xyz/logo/%E6%99%BA%E6%9E%97%E9%AB%94%E8%82%B2%E5%8F%B0.png" group-title="台🎋湾",智林體育台
+http://194.147.100.152/jsy/p3.php/?id=Ay0YtZS3Zt2Qtlw8qDZiRQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="博斯魅力台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%AD%85%E5%8A%9B%E5%8F%B0.png" group-title="台🎋湾",博斯魅力台
+http://194.147.100.152/jsy/p3.php/?id=jOpKogsDdkxqpFxJ50QOng&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="博斯網球台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E7%B6%B2%E7%90%83%E5%8F%B0.png" group-title="台🎋湾",博斯網球台
+http://194.147.100.152/jsy/p3.php/?id=oz5PcAcuBPK_6Pm2R_TL0Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="EURO SPORTS" tvg-logo="https://epg.112114.xyz/logo/EUROSPORTS.png" group-title="台🎋湾",EURO SPORTS
+http://194.147.100.152/jsy/p3.php/?id=Ozu1qxm1qRQM0ZpaWWOHuw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TRACE Urban" tvg-logo="https://epg.112114.xyz/logo/TRACE%20Urban.png" group-title="台🎋湾",TRACE Urban
+http://194.147.100.152/jsy/p3.php/?id=XAKGoAkBrwlNBXhTMxSbMQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Hami體育1台" tvg-logo="https://epg.112114.xyz/logo/Hami%E9%AB%94%E8%82%B21%E5%8F%B0.png" group-title="台🎋湾",Hami體育1台
+http://194.147.100.152/jsy/p3.php/?id=JJMMPffAkE78bMIxNXLHHg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA寵物運動" tvg-logo="https://epg.112114.xyz/logo/ELTA%E5%AF%B5%E7%89%A9%E9%81%8B%E5%8B%95.png" group-title="台🎋湾",ELTA寵物運動
+http://194.147.100.152/jsy/p3.php/?id=npuk4SUxeHpZJMgoBC4msw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育MAX1台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2MAX1%E5%8F%B0.png" group-title="台🎋湾",ELTA體育MAX1台
+http://194.147.100.152/jsy/p3.php/?id=aPpRBsofRhQf1TQGNWYYFQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育MAX2台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2MAX2%E5%8F%B0.png" group-title="台🎋湾",ELTA體育MAX2台
+http://194.147.100.152/jsy/p3.php/?id=dLnHhRPn-MfszTEtAg0liQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育MAX3台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2MAX3%E5%8F%B0.png" group-title="台🎋湾",ELTA體育MAX3台
+http://194.147.100.152/jsy/p3.php/?id=RaOGLUgTAh95kYwVgIMqMA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育MAX4台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2MAX4%E5%8F%B0.png" group-title="台🎋湾",ELTA體育MAX4台
+http://194.147.100.152/jsy/p3.php/?id=-yyWJ6xBWxAGC9mw_zQOwQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育MAX5台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2MAX5%E5%8F%B0.png" group-title="台🎋湾",ELTA體育MAX5台
+http://194.147.100.152/jsy/p3.php/?id=3iHYiMSilO_vozbwW9PJNA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育MAX6台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2MAX6%E5%8F%B0.png" group-title="台🎋湾",ELTA體育MAX6台
+http://194.147.100.152/jsy/p3.php/?id=bWe2FBO410J1RXFKxicUSw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育MAX7台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2MAX7%E5%8F%B0.png" group-title="台🎋湾",ELTA體育MAX7台
+http://194.147.100.152/jsy/p3.php/?id=sepUaCTQB06EvR9gvWQAmQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育MAX8台" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2MAX8%E5%8F%B0.png" group-title="台🎋湾",ELTA體育MAX8台
+http://194.147.100.152/jsy/p3.php/?id=JX_ak5X6vtC8klIEhQbgOA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育台1" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2%E5%8F%B01.png" group-title="台🎋湾",ELTA體育台1
+http://194.147.100.152/jsy/p3.php/?id=MpNjUBaCmRnk2FNJ2RaxIw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育台2" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2%E5%8F%B02.png" group-title="台🎋湾",ELTA體育台2
+http://194.147.100.152/jsy/p3.php/?id=tBm4Z26BVcJdqDwfx9hlCA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育台3" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2%E5%8F%B03.png" group-title="台🎋湾",ELTA體育台3
+http://194.147.100.152/jsy/p3.php/?id=WJqjMaO_pQSncUL0Mqt83w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ELTA體育台4" tvg-logo="https://epg.112114.xyz/logo/ELTA%E9%AB%94%E8%82%B2%E5%8F%B04.png" group-title="台🎋湾",ELTA體育台4
+http://194.147.100.152/jsy/p3.php/?id=3A6n7eE8HFYez1B32diJfw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="博斯高球一台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%B8%80%E5%8F%B0.png" group-title="台🎋湾",博斯高球一台
+http://194.147.100.152/jsy/p3.php/?id=HtKY8zZlFtWZ8tuBKCCnSA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="博斯高球二台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%BA%8C%E5%8F%B0.png" group-title="台🎋湾",博斯高球二台
+http://194.147.100.152/jsy/p3.php/?id=_rhJIkaCpjZQzM2qPFm6sg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="博斯無限一台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E7%84%A1%E9%99%90%E4%B8%80%E5%8F%B0.png" group-title="台🎋湾",博斯無限一台
+http://194.147.100.152/jsy/p3.php/?id=Q3LLb_UhZ4Zd8L1bDsIUDw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="博斯無限二台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E7%84%A1%E9%99%90%E4%BA%8C%E5%8F%B0.png" group-title="台🎋湾",博斯無限二台
+http://194.147.100.152/jsy/p3.php/?id=zmtJ2q2UAfk7bl7UsKefsQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="博斯運動一台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%B8%80%E5%8F%B0.png" group-title="台🎋湾",博斯運動一台
+http://194.147.100.152/jsy/p3.php/?id=Z4ELNg2YNqG615mKBl_fhg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="博斯運動二台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%BA%8C%E5%8F%B0.png" group-title="台🎋湾",博斯運動二台
+http://194.147.100.152/jsy/p3.php/?id=0MeIq7vXinXPrVaBIeugHw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://epg.112114.xyz/logo/DAZN1.png" group-title="台🎋湾",DAZN 1
+http://194.147.100.152/jsy/p3.php/?id=hs_oaLSleZDTwudeBVyo9A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="DAZN 2" tvg-logo="https://epg.112114.xyz/logo/DAZN2.png" group-title="台🎋湾",DAZN 2
+http://194.147.100.152/jsy/p3.php/?id=JckBsb7wY53R_QNJ_od8eQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="DAZN 3" tvg-logo="https://epg.112114.xyz/logo/DAZN3.png" group-title="台🎋湾",DAZN 3
+http://194.147.100.152/jsy/p3.php/?id=cE6kzDCcDhyv4B_ZUSb4rQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Ginx TV電競頻道" tvg-logo="https://epg.112114.xyz/logo/GinxTV%E9%9B%BB%E7%AB%B6%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",Ginx TV電競頻道
+http://194.147.100.152/jsy/p3.php/?id=8D975fah2SGDue3bN7Jn4Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TRACE Sport Stars" tvg-logo="https://epg.112114.xyz/logo/TRACE%20Sport%20Stars.png" group-title="台🎋湾",TRACE Sport Stars
+http://194.147.100.152/jsy/p3.php/?id=sQvGJggBzfrP9mMjH7bHrA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="AXN" tvg-logo="https://epg.112114.xyz/logo/AXN.png" group-title="台🎋湾",AXN
+http://194.147.100.152/jsy/p3.php/?id=vdjpZ-SjPBSqENvnNZED4g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="壹電影" tvg-logo="https://epg.112114.xyz/logo/%E5%A3%B9%E9%9B%BB%E5%BD%B1.png" group-title="台🎋湾",壹電影
+http://194.147.100.152/jsy/p3.php/?id=FX3FYulhECzs-w29Z6jkLA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HBO  HD" tvg-logo="https://epg.112114.xyz/logo/HBOHD.png" group-title="台🎋湾",HBO  HD
+http://194.147.100.152/jsy/p3.php/?id=rSj6XwCUV1uzeWtvQO8n5w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HBO原創" tvg-logo="https://epg.112114.xyz/logo/HBO%E5%8E%9F%E5%89%B5.png" group-title="台🎋湾",HBO原創
+http://194.147.100.152/jsy/p3.php/?id=al4oyfmPQF33e9muoFXXFQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HBO強檔" tvg-logo="https://epg.112114.xyz/logo/HBO%E5%BC%B7%E6%AA%94.png" group-title="台🎋湾",HBO強檔
+http://194.147.100.152/jsy/p3.php/?id=-uFWgMmklj2IgJnrRu_Bsg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HBO家庭" tvg-logo="https://epg.112114.xyz/logo/HBO%E5%AE%B6%E5%BA%AD.png" group-title="台🎋湾",HBO家庭
+http://194.147.100.152/jsy/p3.php/?id=Xw6p7Fs40ese6gIQEv5zlg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="CINEMAX" tvg-logo="https://epg.112114.xyz/logo/CINEMAX.png" group-title="台🎋湾",CINEMAX
+http://194.147.100.152/jsy/p3.php/?id=kcgqaFeQfU7vHTqPHeyffQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="數位電影台" tvg-logo="https://epg.112114.xyz/logo/%E6%95%B8%E4%BD%8D%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",數位電影台
+http://194.147.100.152/jsy/p3.php/?id=QXd6yBXT0ZhySgjc1PHwpw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天電影台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",靖天電影台
+http://194.147.100.152/jsy/p3.php/?id=E4ECLDt479C1KiIwTvE5GA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="靖天映畫台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB%E5%8F%B0.png" group-title="台🎋湾",靖天映畫台
+http://194.147.100.152/jsy/p3.php/?id=yZxS6vi9x3UfmQHgrCmDrw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="緯來電影台" tvg-logo="https://epg.112114.xyz/logo/%E7%B7%AF%E4%BE%86%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",緯來電影台
+http://194.147.100.152/jsy/p3.php/?id=OBnLOHZ8puD7N_mJRfcBCg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東森洋片台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E6%B4%8B%E7%89%87%E5%8F%B0.png" group-title="台🎋湾",東森洋片台
+http://194.147.100.152/jsy/p3.php/?id=Rfoi6kK9Ol9eHuTRme8cCw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東森電影台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",東森電影台
+http://194.147.100.152/jsy/p3.php/?id=oDQLSOjPr4z--sAeRPNr3g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍華洋片台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E8%8F%AF%E6%B4%8B%E7%89%87%E5%8F%B0.png" group-title="台🎋湾",龍華洋片台
+http://194.147.100.152/jsy/p3.php/?id=aD7yBWvd-ZoqW3sr1hde7w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍華電影台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E8%8F%AF%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",龍華電影台
+http://194.147.100.152/jsy/p3.php/?id=3vP-25Zj897p2CKVPT9VfA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="龍祥電影台" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%8D%E7%A5%A5%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",龍祥電影台
+http://194.147.100.152/jsy/p3.php/?id=PZr0XILK2WckAKUwwhf9Xg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="美亞電影台" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",美亞電影台
+http://194.147.100.152/jsy/p3.php/?id=Vmdr9Q1ODAlbzSflRRcRRA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="amc最愛電影" tvg-logo="https://epg.112114.xyz/logo/amc%E6%9C%80%E6%84%9B%E9%9B%BB%E5%BD%B1.png" group-title="台🎋湾",amc最愛電影
+http://194.147.100.152/jsy/p3.php/?id=yPvLknYioFLUAq5MzdlgiQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="KIX動作電影" tvg-logo="https://epg.112114.xyz/logo/KIX%E5%8B%95%E4%BD%9C%E9%9B%BB%E5%BD%B1.png" group-title="台🎋湾",KIX動作電影
+http://194.147.100.152/jsy/p3.php/?id=KZF_GibPPgjfJgaSmLAt9Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="好萊塢電影台" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%BD%E8%90%8A%E5%A1%A2%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",好萊塢電影台
+http://194.147.100.152/jsy/p3.php/?id=XH5sSnejLd5nD6c1nmukCA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="華納電視頻道" tvg-logo="https://epg.112114.xyz/logo/%E8%8F%AF%E7%B4%8D%E9%9B%BB%E8%A6%96%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",華納電視頻道
+http://194.147.100.152/jsy/p3.php/?id=O9V5dubriFqgZTTzlljUIg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="CinemaWorld" tvg-logo="https://epg.112114.xyz/logo/CinemaWorld.png" group-title="台🎋湾",CinemaWorld
+http://194.147.100.152/jsy/p3.php/?id=rv4IHtfkmsrFq0xlDq9uOg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="CATCHPLAY電影台" tvg-logo="https://epg.112114.xyz/logo/CATCHPLAY%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",CATCHPLAY電影台
+http://194.147.100.152/jsy/p3.php/?id=gdwVRyVApWBExuqhy5EC4A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Thrill驚慄電影台" tvg-logo="https://epg.112114.xyz/logo/Thrill%E9%A9%9A%E6%85%84%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="台🎋湾",Thrill驚慄電影台
+http://194.147.100.152/jsy/p3.php/?id=GqKDUnP5VtbGPMG8e9WmUw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Tvn" tvg-logo="https://epg.112114.xyz/logo/Tvn.png" group-title="台🎋湾",Tvn
+http://194.147.100.152/jsy/p3.php/?id=tx_WlavFi0Yj_Nb-iyxUGg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TLC" tvg-logo="https://epg.112114.xyz/logo/TLC.png" group-title="台🎋湾",TLC
+http://194.147.100.152/jsy/p3.php/?id=lFq46zSWrdTGLdxf15cagQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HGTV" tvg-logo="https://epg.112114.xyz/logo/HGTV.png" group-title="台🎋湾",HGTV
+http://194.147.100.152/jsy/p3.php/?id=5FTqnCm1BzAhXM9r-LluAw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="INULTRA" tvg-logo="https://epg.112114.xyz/logo/INULTRA.png" group-title="台🎋湾",INULTRA
+http://194.147.100.152/jsy/p3.php/?id=GJYA3PytP2nLIS1adep_mQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="探索頻道" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",探索頻道
+http://194.147.100.152/jsy/p3.php/?id=qRhv5grRu0ODD6XJsA7YYQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="動物星球" tvg-logo="https://epg.112114.xyz/logo/%E5%8B%95%E7%89%A9%E6%98%9F%E7%90%83.png" group-title="台🎋湾",動物星球
+http://194.147.100.152/jsy/p3.php/?id=XlxgCTuWA_il9xS5fjPCPQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="歷史頻道" tvg-logo="https://epg.112114.xyz/logo/%E6%AD%B7%E5%8F%B2%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",歷史頻道
+http://194.147.100.152/jsy/p3.php/?id=NwULisz-eDekCrZ8gIfJxg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="幸福空間" tvg-logo="https://epg.112114.xyz/logo/%E5%B9%B8%E7%A6%8F%E7%A9%BA%E9%96%93.png" group-title="台🎋湾",幸福空間
+http://194.147.100.152/jsy/p3.php/?id=ImKmAeiTURpZSltSVaZmnQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Ci罪案偵緝" tvg-logo="https://epg.112114.xyz/logo/Ci%E7%BD%AA%E6%A1%88%E5%81%B5%E7%B7%9D.png" group-title="台🎋湾",Ci罪案偵緝
+http://194.147.100.152/jsy/p3.php/?id=r9xCKIdV9DKtYi_P8eqeUA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="達文西頻道" tvg-logo="https://epg.112114.xyz/logo/%E9%81%94%E6%96%87%E8%A5%BF%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",達文西頻道
+http://194.147.100.152/jsy/p3.php/?id=O4BItzKAUEJKlNWHHFD5lg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="麥哲倫頻道" tvg-logo="https://epg.112114.xyz/logo/%E9%BA%A5%E5%93%B2%E5%80%AB%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",麥哲倫頻道
+http://194.147.100.152/jsy/p3.php/?id=kwrFy29TJpfqQyWWDsHzCw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="數位紀實台" tvg-logo="https://epg.112114.xyz/logo/%E6%95%B8%E4%BD%8D%E7%B4%80%E5%AF%A6%E5%8F%B0.png" group-title="台🎋湾",數位紀實台
+http://194.147.100.152/jsy/p3.php/?id=UjqUC3J8qmiqVPbS8eLhhg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Smart知識台" tvg-logo="https://epg.112114.xyz/logo/Smart%E7%9F%A5%E8%AD%98%E5%8F%B0.png" group-title="台🎋湾",Smart知識台
+http://194.147.100.152/jsy/p3.php/?id=5YB2iHnzYJLIpHns5x40TA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="探索頻道ASIA" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E9%A0%BB%E9%81%93ASIA.png" group-title="台🎋湾",探索頻道ASIA
+http://194.147.100.152/jsy/p3.php/?id=aopbjDZ_fbmvXSefGUwN-Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="探索科學頻道" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E7%A7%91%E5%AD%B8%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",探索科學頻道
+http://194.147.100.152/jsy/p3.php/?id=nSRDE2qvIQgMUpEQlIOX3g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="探索家庭健康" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E5%AE%B6%E5%BA%AD%E5%81%A5%E5%BA%B7.png" group-title="台🎋湾",探索家庭健康
+http://194.147.100.152/jsy/p3.php/?id=6cnHHc5FnSSyw0kHOvDXOQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="探索動力頻道" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E5%8B%95%E5%8A%9B%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",探索動力頻道
+http://194.147.100.152/jsy/p3.php/?id=28OpsI60XOkQ3zKYSYbLYA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="CNEX紀實頻道" tvg-logo="https://epg.112114.xyz/logo/CNEX%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png" group-title="台🎋湾",CNEX紀實頻道
+http://194.147.100.152/jsy/p3.php/?id=WzC5jwNtZ9aHXSOAEsCA-Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Lifetime" tvg-logo="https://epg.112114.xyz/logo/Lifetime.png" group-title="台🎋湾",Lifetime
+http://194.147.100.152/jsy/p3.php/?id=lqjtdTKsi05DwobR5FYStg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="BBC Earth" tvg-logo="https://epg.112114.xyz/logo/BBC%20Earth.png" group-title="台🎋湾",BBC Earth
+http://194.147.100.152/jsy/p3.php/?id=EPO86zErgj6adG3wlUr2zw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ROCK Action" tvg-logo="https://epg.112114.xyz/logo/ROCKAction.png" group-title="台🎋湾",ROCK Action
+http://194.147.100.152/jsy/p3.php/?id=dKh1JvFAP_GafFMQjx3wRQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="LOVE NATURE" tvg-logo="https://epg.112114.xyz/logo/LOVE%20NATURE.png" group-title="台🎋湾",LOVE NATURE
+http://194.147.100.152/jsy/p3.php/?id=NWeib2surx8FqvkNE-DedA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="PET CLUB TV" tvg-logo="https://epg.112114.xyz/logo/PET%20CLUB%20TV.png" group-title="台🎋湾",PET CLUB TV
+http://194.147.100.152/jsy/p3.php/?id=Eeg48jvTM3n5q6JvnNhSWA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ROCK X Stream" tvg-logo="https://epg.112114.xyz/logo/ROCKXStream.png" group-title="台🎋湾",ROCK X Stream
+http://194.147.100.152/jsy/p3.php/?id=SqElk0Es1Co6SaYGDGM9tg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Travel Channel" tvg-logo="https://epg.112114.xyz/logo/Travel%20Channel.png" group-title="台🎋湾",Travel Channel
+http://194.147.100.152/jsy/p3.php/?id=c9349H5x9TXcYG2ZMsrQpg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Global Trekker" tvg-logo="https://epg.112114.xyz/logo/GlobalTrekker.png" group-title="台🎋湾",Global Trekker
+http://194.147.100.152/jsy/p3.php/?id=nEjRu6oEmIplzu_10scSDg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="BBC Lifestyle HD" tvg-logo="https://epg.112114.xyz/logo/BBCLifestyleHD.png" group-title="台🎋湾",BBC Lifestyle HD
+http://194.147.100.152/jsy/p3.php/?id=6PLs4pJpjNtypPtaDrJ10g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ROCK Entertainment" tvg-logo="https://epg.112114.xyz/logo/ROCKEntertainment.png" group-title="台🎋湾",ROCK Entertainment
+http://194.147.100.152/jsy/p3.php/?id=779m9W_Qus5WjaYVC7svog&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="DW" tvg-logo="https://epg.112114.xyz/logo/DW.png" group-title="台🎋湾",DW
+http://194.147.100.152/jsy/p3.php/?id=Go23UkqafWzFOjX-Kt7hrg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="CNN" tvg-logo="https://epg.112114.xyz/logo/CNN.png" group-title="台🎋湾",CNN
+http://194.147.100.152/jsy/p3.php/?id=yhInPa8PxcUmVIXePrIeYw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="BBC" tvg-logo="https://epg.112114.xyz/logo/BBC.png" group-title="台🎋湾",BBC
+http://194.147.100.152/jsy/p3.php/?id=YTQYrrpKgx_YUKLwL8jc2A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FOX news" tvg-logo="https://epg.112114.xyz/logo/FOXnews.png" group-title="台🎋湾",FOX news
+http://194.147.100.152/jsy/p3.php/?id=pTKXC4Qbazfl4GFv0UYnnw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="ABC News" tvg-logo="https://epg.112114.xyz/logo/ABC%20News.png" group-title="台🎋湾",ABC News
+http://194.147.100.152/jsy/p3.php/?id=MpuiCfTRl6eTke92whUp4A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="SKY NEWS" tvg-logo="https://epg.112114.xyz/logo/SKYNEWS.png" group-title="台🎋湾",SKY NEWS
+http://194.147.100.152/jsy/p3.php/?id=ocMe8yvyt1fZAZr7xyK9rw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="TV5Monde" tvg-logo="https://epg.112114.xyz/logo/TV5Monde.png" group-title="台🎋湾",TV5Monde
+http://194.147.100.152/jsy/p3.php/?id=oTAGkyYtme9vIE5B3EeTWg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Euronews" tvg-logo="https://epg.112114.xyz/logo/Euronews.png" group-title="台🎋湾",Euronews
+http://194.147.100.152/jsy/p3.php/?id=Q803uJJGZZipnTWCde-kvQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FRANCE 24" tvg-logo="https://epg.112114.xyz/logo/FRANCE24.png" group-title="台🎋湾",FRANCE 24
+http://194.147.100.152/jsy/p3.php/?id=-VW2QJXNqtm8o2KmzEm6uw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="鏡新聞频道" tvg-logo="https://epg.112114.xyz/logo/%E9%8F%A1%E6%96%B0%E8%81%9E%E9%A2%91%E9%81%93.png" group-title="台🎋湾",鏡新聞频道
+http://194.147.100.152/jsy/p3.php/?id=F4Yley0uaEaW1ZAcrNkdAQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="公視新聞台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AC%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",公視新聞台
+http://194.147.100.152/jsy/p3.php/?id=6sVmYrmUj-wJsUFQn6KN7A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中天新聞台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",中天新聞台
+http://194.147.100.152/jsy/p3.php/?id=O_JtMdSY8LXXIE2gqeZ4cQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中天新聞二" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E8%81%9E%E4%BA%8C.png" group-title="台🎋湾",中天新聞二
+http://194.147.100.152/jsy/p3.php/?id=mfq4xjq-ZpiMTcxgaprM8g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="非凡新聞台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%9E%E5%87%A1%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",非凡新聞台
+http://194.147.100.152/jsy/p3.php/?id=5lZtkgqEwnrkfO-7pzlq0g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東森新聞台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",東森新聞台
+http://194.147.100.152/jsy/p3.php/?id=SMSKS6pFW2fZXYFIZCk-Sw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="民視新聞台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",民視新聞台
+http://194.147.100.152/jsy/p3.php/?id=_5ym81ZCQItfJzeMzOdQBw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="年代新聞台" tvg-logo="https://epg.112114.xyz/logo/%E5%B9%B4%E4%BB%A3%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",年代新聞台
+http://194.147.100.152/jsy/p3.php/?id=fx0uwn6YVp07gyCzXwj2Aw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="三立新聞台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",三立新聞台
+http://194.147.100.152/jsy/p3.php/?id=DmDtJ19fEWULqljsSHkyyg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="三立 iNEWS" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8BiNEWS.png" group-title="台🎋湾",三立 iNEWS
+http://194.147.100.152/jsy/p3.php/?id=CPRaFAxCXVbX7vtIaOg99g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="壹電視新聞" tvg-logo="https://epg.112114.xyz/logo/%E5%A3%B9%E9%9B%BB%E8%A6%96%E6%96%B0%E8%81%9E.png" group-title="台🎋湾",壹電視新聞
+http://194.147.100.152/jsy/p3.php/?id=FARtoW1YOXHVvNRxq9OvEA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="台視新聞台" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",台視新聞台
+http://194.147.100.152/jsy/p3.php/?id=z8WcUeeGWTWRhGSlXaHnKw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="台視財經台" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A6%96%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="台🎋湾",台視財經台
+http://194.147.100.152/jsy/p3.php/?id=PtWfRILnKeHX3CG_sqp90w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="華視新聞台" tvg-logo="https://epg.112114.xyz/logo/%E8%8F%AF%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",華視新聞台
+http://194.147.100.152/jsy/p3.php/?id=Hz8JkQSrgZAifd92SHiiAA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中視新聞台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",中視新聞台
+http://194.147.100.152/jsy/p3.php/?id=UcJ5vdioXUpwpxSi9_GFPg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="中天亞洲台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E4%BA%9E%E6%B4%B2%E5%8F%B0.png" group-title="台🎋湾",中天亞洲台
+http://194.147.100.152/jsy/p3.php/?id=twMZoDpMXCg3S7IXKeu89w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="東森財經台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="台🎋湾",東森財經台
+http://194.147.100.152/jsy/p3.php/?id=ocUBK5srW4e2W6ByFhTArQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="寰宇財經台" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="台🎋湾",寰宇財經台
+http://194.147.100.152/jsy/p3.php/?id=J2z_sXw0G7GNN7zIJFTK5A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="寰宇新聞台" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",寰宇新聞台
+http://194.147.100.152/jsy/p3.php/?id=J9vyNCg59qfGIOICGjuTEQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="彭博財經台" tvg-logo="https://epg.112114.xyz/logo/%E5%BD%AD%E5%8D%9A%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="台🎋湾",彭博財經台
+http://194.147.100.152/jsy/p3.php/?id=hoJ0geeDICbD3-Lbsng5fA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="今日俄羅斯" tvg-logo="https://epg.112114.xyz/logo/%E4%BB%8A%E6%97%A5%E4%BF%84%E7%BE%85%E6%96%AF.png" group-title="台🎋湾",今日俄羅斯
+http://194.147.100.152/jsy/p3.php/?id=sBMQWkBKPL5D24ZJa-uyRA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="半島新聞台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%8A%E5%B3%B6%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台🎋湾",半島新聞台
+http://194.147.100.152/jsy/p3.php/?id=KaqOuyXKi54dAFN8RiB3ew&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="阿裏郎電視台" tvg-logo="https://epg.112114.xyz/logo/%E9%98%BF%E8%A3%8F%E9%83%8E%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="台🎋湾",阿裏郎電視台
+http://194.147.100.152/jsy/p3.php/?id=MkMlI2s2546FONxNuse4sw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="NHK新聞資訊台" tvg-logo="https://epg.112114.xyz/logo/NHK%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A%E5%8F%B0.png" group-title="台🎋湾",NHK新聞資訊台
+http://194.147.100.152/jsy/p3.php/?id=2r5Vv9E1rlmx_E8iDgFGQg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="寰宇新聞台灣台" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="台🎋湾",寰宇新聞台灣台
+http://194.147.100.152/jsy/p3.php/?id=2T4mm2NG-aBNxInxLSNnEw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="XXL" tvg-logo="https://epg.112114.xyz/logo/XXL.png" group-title="测🎋试",XXL
+http://194.147.100.152/jsy/p3.php?id=xS70sAvui8W7jOhujTeNwA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="OX-AX" tvg-logo="https://epg.112114.xyz/logo/OX-AX.png" group-title="测🎋试",OX-AX
+http://194.147.100.152/jsy/p3.php?id=fTRRazNimADZBTRRT8sl4Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="XY Max" tvg-logo="https://epg.112114.xyz/logo/XYMax.png" group-title="测🎋试",XY Max
+http://194.147.100.152/jsy/p3.php?id=ygX5V1fVu4pFmm1QRp5WWw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="XY Mix" tvg-logo="https://epg.112114.xyz/logo/XYMix.png" group-title="测🎋试",XY Mix
+http://194.147.100.152/jsy/p3.php?id=eT9OJvqKENrckgrtVS52Ug&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Shalun" tvg-logo="https://epg.112114.xyz/logo/Shalun.png" group-title="测🎋试",Shalun
+http://194.147.100.152/jsy/p3.php?id=4OGD306elvD_ddl1P8CXug&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="XY Plus" tvg-logo="https://epg.112114.xyz/logo/XYPlus.png" group-title="测🎋试",XY Plus
+http://194.147.100.152/jsy/p3.php?id=NkWLz5yXG-IloqsjTcsD1A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Erox HD" tvg-logo="https://epg.112114.xyz/logo/EroxHD.png" group-title="测🎋试",Erox HD
+http://194.147.100.152/jsy/p3.php?id=WYx9z6acL-eW5wp8IHgzRw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="KinoXXX" tvg-logo="https://epg.112114.xyz/logo/KinoXXX.png" group-title="测🎋试",KinoXXX
+http://194.147.100.152/jsy/p3.php?id=Xu7vRSSnR9BtleHaZNBKsQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="O-la-la" tvg-logo="https://epg.112114.xyz/logo/O-la-la.png" group-title="测🎋试",O-la-la
+http://194.147.100.152/jsy/p3.php?id=iz2izamcSyOkBvZG5D_56Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Babes TV" tvg-logo="https://epg.112114.xyz/logo/BabesTV.png" group-title="测🎋试",Babes TV
+http://194.147.100.152/jsy/p3.php?id=FzyuhU0r7lvMcNo2NLYq0g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV 2" tvg-logo="https://epg.112114.xyz/logo/FAPTV2.png" group-title="测🎋试",FAP TV 2
+http://194.147.100.152/jsy/p3.php?id=Zj0NXsS6dIsk1osFx4o5sQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV 3" tvg-logo="https://epg.112114.xyz/logo/FAPTV3.png" group-title="测🎋试",FAP TV 3
+http://194.147.100.152/jsy/p3.php?id=8fAYQ6b4pR5_p__5a4VqTw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV 4" tvg-logo="https://epg.112114.xyz/logo/FAPTV4.png" group-title="测🎋试",FAP TV 4
+http://194.147.100.152/jsy/p3.php?id=SEqHx5dhA4c38oYDOO62Kg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Red Lips" tvg-logo="https://epg.112114.xyz/logo/RedLips.png" group-title="测🎋试",Red Lips
+http://194.147.100.152/jsy/p3.php?id=YCdLervSz-dppZCXXDIsSA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Gay-porno" tvg-logo="https://epg.112114.xyz/logo/Gay-porno.png" group-title="测🎋试",Gay-porno
+http://194.147.100.152/jsy/p3.php?id=05SNeN-sZdpYI0PyeAy8lQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="EXXXotica" tvg-logo="https://epg.112114.xyz/logo/EXXXotica.png" group-title="测🎋试",EXXXotica
+http://194.147.100.152/jsy/p3.php?id=ZG9ZxdWnf2X1CRsgoRnP5w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Extasy HD" tvg-logo="https://epg.112114.xyz/logo/ExtasyHD.png" group-title="测🎋试",Extasy HD
+http://194.147.100.152/jsy/p3.php?id=4YdifRJzmDbk3ubc2RMiZQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Vivid Red" tvg-logo="https://epg.112114.xyz/logo/VividRed.png" group-title="测🎋试",Vivid Red
+http://194.147.100.152/jsy/p3.php?id=jZPu-vaO_w-WMfAkqqYc8g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Dorcel TV" tvg-logo="https://epg.112114.xyz/logo/DorcelTV.png" group-title="测🎋试",Dorcel TV
+http://194.147.100.152/jsy/p3.php?id=hL4IWYEN907bwwAeSOM5Nw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Playboy TV" tvg-logo="https://epg.112114.xyz/logo/PlayboyTV.png" group-title="测🎋试",Playboy TV
+http://194.147.100.152/jsy/p3.php?id=fUYj6eeHJe1N8OXN7D9hvw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Private TV" tvg-logo="https://epg.112114.xyz/logo/PrivateTV.png" group-title="测🎋试",Private TV
+http://194.147.100.152/jsy/p3.php?id=7tPfGf6GlcOStMCZM558AA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Hustler HD" tvg-logo="https://epg.112114.xyz/logo/HustlerHD.png" group-title="测🎋试",Hustler HD
+http://194.147.100.152/jsy/p3.php?id=65JCrulULzlz2aWlnn2TAg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV BBW" tvg-logo="https://epg.112114.xyz/logo/FAPTVBBW.png" group-title="测🎋试",FAP TV BBW
+http://194.147.100.152/jsy/p3.php?id=aVUn_YXts1-NPWSwf1U7ew&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV Anal" tvg-logo="https://epg.112114.xyz/logo/FAPTVAnal.png" group-title="测🎋试",FAP TV Anal
+http://194.147.100.152/jsy/p3.php?id=A50b7VdlVAR6WAUJQIKizA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Redlight HD" tvg-logo="https://epg.112114.xyz/logo/RedlightHD.png" group-title="测🎋试",Redlight HD
+http://194.147.100.152/jsy/p3.php?id=7yTap_siEfw050PKeTP4mg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Blue Hustler" tvg-logo="https://epg.112114.xyz/logo/BlueHustler.png" group-title="测🎋试",Blue Hustler
+http://194.147.100.152/jsy/p3.php?id=k8pOANRXQLUW9A0qPDpdhg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV Teens" tvg-logo="https://epg.112114.xyz/logo/FAPTVTeens.png" group-title="测🎋试",FAP TV Teens
+http://194.147.100.152/jsy/p3.php?id=7jJhk0zuoZbcGGdTI-IVUA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Russkaia Noch" tvg-logo="https://epg.112114.xyz/logo/RusskaiaNoch.png" group-title="测🎋试",Russkaia Noch
+http://194.147.100.152/jsy/p3.php?id=txKCGfSLWDk7-PssjRjEeQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV Parody" tvg-logo="https://epg.112114.xyz/logo/FAPTVParody.png" group-title="测🎋试",FAP TV Parody
+http://194.147.100.152/jsy/p3.php?id=5urnerA-0XubhIuVus7kQA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV Lesbian" tvg-logo="https://epg.112114.xyz/logo/FAPTVLesbian.png" group-title="测🎋试",FAP TV Lesbian
+http://194.147.100.152/jsy/p3.php?id=uI6a15ttKnuBKtJLNUhKYw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Penthouse Gold" tvg-logo="https://epg.112114.xyz/logo/PenthouseGold.png" group-title="测🎋试",Penthouse Gold
+http://194.147.100.152/jsy/p3.php?id=PcN-F1yGOxR5tObqpim-4w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Barely Legal TV" tvg-logo="https://epg.112114.xyz/logo/BarelyLegalTV.png" group-title="测🎋试",Barely Legal TV
+http://194.147.100.152/jsy/p3.php?id=t7Go4eoSh-VntqObSthZrw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="French Lover TV" tvg-logo="https://epg.112114.xyz/logo/FrenchLoverTV.png" group-title="测🎋试",French Lover TV
+http://194.147.100.152/jsy/p3.php?id=oPLSuzCenv446gwsTtvN6Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="FAP TV Compilation" tvg-logo="https://epg.112114.xyz/logo/FAPTVCompilation.png" group-title="测🎋试",FAP TV Compilation
+http://194.147.100.152/jsy/p3.php?id=QCy1H0p0LKEhAAMuyKpRvA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Brazzers TV Europe" tvg-logo="https://epg.112114.xyz/logo/BrazzersTVEurope.png" group-title="测🎋试",Brazzers TV Europe
+http://194.147.100.152/jsy/p3.php?id=Q64n72RQNrBv1ZU2mFLR7w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Penthouse Quickies" tvg-logo="https://epg.112114.xyz/logo/PenthouseQuickies.png" group-title="测🎋试",Penthouse Quickies
+http://194.147.100.152/jsy/p3.php?id=3WtkG1OZYnG0ReggAUzOSw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HOT" tvg-logo="https://epg.112114.xyz/logo/HOT.png" group-title="测🎋试",HOT
+http://194.147.100.152/jsy/p3.php?id=DyZOM51IkL-Xr2uAIb8n2Q&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="HAPPY" tvg-logo="https://epg.112114.xyz/logo/HAPPY.png" group-title="测🎋试",HAPPY
+http://194.147.100.152/jsy/p3.php?id=i89LlIYsIFkZDn4nDayqZw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="Hiplay" tvg-logo="https://epg.112114.xyz/logo/Hiplay.png" group-title="测🎋试",Hiplay
+http://194.147.100.152/jsy/p3.php?id=vxgYchzpP-yoqoh4bYUdew&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="松視1台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%BE%E8%A7%861%E5%8F%B0.png" group-title="测🎋试",松視1台
+http://194.147.100.152/jsy/p3.php?id=IzR52QRYkoUVOExtaa8KoQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="松視2台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%BE%E8%A7%862%E5%8F%B0.png" group-title="测🎋试",松視2台
+http://194.147.100.152/jsy/p3.php?id=sJpar3YzhVGxJalMQFv8qw&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="松視3台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%BE%E8%A7%863%E5%8F%B0.png" group-title="测🎋试",松視3台
+http://194.147.100.152/jsy/p3.php?id=dcYlOHHT5qWdqjFVecDWMg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="松視4台" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%BE%E8%A7%864%E5%8F%B0.png" group-title="测🎋试",松視4台
+http://194.147.100.152/jsy/p3.php?id=6H7QmZfdwUhXI7AvKyOQ8w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="彩虹E台" tvg-logo="https://epg.112114.xyz/logo/%E5%BD%A9%E8%99%B9E%E5%8F%B0.png" group-title="测🎋试",彩虹E台
+http://194.147.100.152/jsy/p3.php?id=f6Lnwc32qfFmCq5_-cvm3A&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="彩虹電影" tvg-logo="https://epg.112114.xyz/logo/%E5%BD%A9%E8%99%B9%E7%94%B5%E5%BD%B1.png" group-title="测🎋试",彩虹電影
+http://194.147.100.152/jsy/p3.php?id=P-nD0kzPpguYKxxO7797Vg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="樂活頻道" tvg-logo="https://epg.112114.xyz/logo/%E6%A8%82%E6%B4%BB%E9%A0%BB%E9%81%93.png" group-title="测🎋试",樂活頻道
+http://194.147.100.152/jsy/p3.php?id=AdmdKJR2cX4QzLSeyjOwEQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="香蕉台HD" tvg-logo="https://epg.112114.xyz/logo/%E9%A6%99%E8%95%89%E5%8F%B0HD.png" group-title="测🎋试",香蕉台HD
+http://194.147.100.152/jsy/p3.php?id=8Pr81iQetvuPhkQJpCx0SQ&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="驚豔台HD" tvg-logo="https://epg.112114.xyz/logo/%E9%A9%9A%E8%B1%94%E5%8F%B0HD.png" group-title="测🎋试",驚豔台HD
+http://194.147.100.152/jsy/p3.php?id=kIGuzOspuD6CCiGWZaYFjg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="彩虹K頻道" tvg-logo="https://epg.112114.xyz/logo/%E5%BD%A9%E8%99%B9K%E9%A0%BB%E9%81%93.png" group-title="测🎋试",彩虹K頻道
+http://194.147.100.152/jsy/p3.php?id=C238w532yoL_QoDPwB8w3w&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="潘朵啦玩美台" tvg-logo="https://epg.112114.xyz/logo/%E6%BD%98%E6%9C%B5%E5%95%A6%E7%8E%A9%E7%BE%8E%E5%8F%B0.png" group-title="测🎋试",潘朵啦玩美台
+http://194.147.100.152/jsy/p3.php?id=7H8_SDosV8jie2Uoa5ooqA&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="潘朵啦粉紅台" tvg-logo="https://epg.112114.xyz/logo/%E6%BD%98%E6%9C%B5%E5%95%A6%E7%B2%89%E7%BA%A2%E5%8F%B0.png" group-title="测🎋试",潘朵啦粉紅台
+http://194.147.100.152/jsy/p3.php?id=jLVKN188UYYg4eUQtdHZFg&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
+#EXTINF:-1 tvg-id="極限电影台" tvg-logo="https://epg.112114.xyz/logo/%E6%A5%B5%E9%99%90%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="测🎋试",極限电影台
+http://194.147.100.152/jsy/p3.php?id=VENERWww5kZhFaGcMvsQ1g&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
 #EXTINF:-1 tvg-name="AMC 电影台音乐" group-title="电🎋影",AMC 电影台音乐
 https://AMChls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="CCTV怀旧剧场" group-title="电🎋影",CCTV怀旧剧场
